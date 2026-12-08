@@ -64,13 +64,20 @@ Rf = 15K *2=30KΩ
 
 
   **CIRCUIT DIAGRAM**
+<img width="1622" height="1536" alt="image" src="https://github.com/user-attachments/assets/15f1e917-cd49-4191-876b-4f1fd310fdb5" />
+
+<img width="1600" height="1379" alt="image" src="https://github.com/user-attachments/assets/2c8941e7-5298-4edb-8bb4-d52145a874df" />
 
 
   **MODEL GRAPH:**
 
+<img width="1600" height="1202" alt="image" src="https://github.com/user-attachments/assets/5c9ea453-0882-4563-adcf-6972af09ec4c" />
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/6f1b45b5-feae-43c1-b02f-a912171989a1" />
 
   **TABULATION:**
- 
+ <img width="1600" height="1010" alt="image" src="https://github.com/user-attachments/assets/c8541410-7e9f-4d56-84fb-317462b7142c" />
+
+<img width="1566" height="1160" alt="image" src="https://github.com/user-attachments/assets/4fb3df0b-e8f6-40ce-b7cf-4e2294ad2d8c" />
 
 
 
